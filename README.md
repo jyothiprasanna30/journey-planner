@@ -1,6 +1,6 @@
 # Task 3: Journey Planner in JavaScript
 
-Live page: https://YOUR-NAME.github.io/YOUR-REPO/
+Live page: https://jyothiprasanna30.github.io/YOUR-REPO/
 
 A page that shows the direct boats between two jetties of the fictional Nadipaar Ferry Co-operative.
 
